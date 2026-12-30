@@ -1,0 +1,27 @@
+# Terraform provider cache
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Saved Terraform plans
+*.tfplan
+/lab01
+/lab01-destroy
+
+# Sensitive variable and environment files
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+
+# Private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Terraform crash logs
+crash.log
+crash.*.log
